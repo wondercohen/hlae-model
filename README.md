@@ -80,3 +80,4 @@ Questions, critical perspectives and professional discussion are welcome.
 ## Attribution and rights
 
 See [COPYRIGHT.md](COPYRIGHT.md). No open-source or open-content licence has been granted by this repository.
+
